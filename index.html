@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>  -->
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap/bootstrap5.min.css">
+    <link rel="stylesheet" href="bootstrap/bootstrap.bundle.min.js">
+    <title>JavaScript</title>
+</head>
+<body>
+ <button onclick="this.innerHTML = Date()">the date is?</button>
+ <hr>
+ <button onclick="displayDate()">the date is</button>
+ <p id="demo"></p>
+
+ <script>
+  function displayDate() {
+    document.getElementById("demo").innerHTML = Date();
+  }
+
+ </script>
+ <hr>
+<p id="demo2"></p>
+ <script>
+  let str = "apple, banana, kiwi"
+  document.getElementById("demo2").innerHTML = str.slice(0, 6)
+ </script>
+ <p id="demo1"></p>
+
+ <script>
+  let str1 = "apple, banana, kiwi"
+  document.getElementById("demo1").innerHTML = str.slice(-12, str1.length);
+ </script>
+
+ <p id="demo3"></p>
+ <script>
+  let str3 = "please locate where 'locate' occurs!"
+  document.getElementById("demo3").innerHTML = str3.indexOf("where");
+ </script>
+
+ <p id="demo4"></p>
+ <script>
+  let str4 = "Please locate where locate occurs!"
+  document.getElementById("demo4").innerHTML = str4.lastIndexOf("locate");
+ </script>
+
+ <p id="demo5"></p>
+ <script>
+  let str5 = "Please locate where 'locate' occurs";
+  document.getElementById("demo5").innerHTML = str5.search("locate");
+ </script>
+
+
+<hr>
+<p id="demo6"></p>
+ <script>
+  let text1 = `Hello world`;
+  document.getElementById("demo6").innerHTML = text1;
+ </script>
+
+ <hr>
+ <p id="demo7"></p>
+ <script>
+  let text2 = `the qiuck
+  brown fox
+  jumps over
+  the lazy dog!`
+
+  document.getElementById("demo7").innerHTML = text2;
+ </script>
+</body>
+</html>
